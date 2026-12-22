@@ -39,6 +39,10 @@ if st.button("Estimate Transfer Fee", type="primary", use_container_width=True):
     to_id = int(club_lookup.loc[buying_club, "club_id"])
     to_lg = str(club_lookup.loc[buying_club, "domestic_competition_id"])
 
+    if to_id == from_id:
+        st.warning(f"{p['name']} already plays for **{buying_club}**. Please select a different buying club.")
+        st.stop()
+
     age = float(p["age"])
     games_365 = int(p["games_365"])
     minutes_365 = int(p["minutes_365"])
