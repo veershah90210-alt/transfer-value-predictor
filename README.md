@@ -1,5 +1,7 @@
 # ⚽ Football Transfer Value Predictor
 
+**Live App:** [football-transfer-value-predictor-2026.streamlit.app](https://football-transfer-value-predictor-2026.streamlit.app/)
+
 An end-to-end machine learning project that predicts **actual permanent transfer fees** across Europe's top five leagues (Premier League, La Liga, Serie A, Bundesliga, and Ligue 1) using **pure pre-transfer match stats and context** — no Transfermarkt market values used.
 
 ## Dataset & Filtering Pipeline
