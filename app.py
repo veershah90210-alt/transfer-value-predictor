@@ -117,4 +117,4 @@ if st.button("Estimate Transfer Fee", type="primary", use_container_width=True):
     c8.metric("Nationality", p["country_of_citizenship"])
 
 st.divider()
-st.caption("Model snapshot: December 22, 2026  •  Valuations are powered by historical top-5 league transfers and pre-transfer performance data. Actual fees may vary due to contract length, release clauses, and club negotiations.")
+st.caption("Dataset through June 28, 2026  •  Valuations are powered by historical top-5 league transfers and pre-transfer performance data. Actual fees may vary due to contract length, release clauses, and club negotiations.")

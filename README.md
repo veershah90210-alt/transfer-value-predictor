@@ -48,7 +48,7 @@ Overall improvement from baseline to final 60/40 ensemble: **-45.2% MAE**, **-37
 - `eda.ipynb` — full step-by-step workflow: cleaning, EDA plots, feature engineering, model versions, and error analysis
 - `app.py` — Streamlit web app (pick a player and buying club for an instant fee estimate)
 - `transfer_value_model_v1.joblib` — saved 60/40 Ridge + HistGradientBoosting ensemble
-- `player_stats.csv` (`4,477` active players) & `clubs_top5.csv` (`176` clubs) — compact pre-aggregated deployment files
+- `player_stats.csv` (`3,776` active players) & `clubs_top5.csv` (`176` clubs) — compact pre-aggregated deployment files
 - `requirements.txt` — Python dependencies
 
 ## Run Locally
@@ -59,4 +59,4 @@ python -m streamlit run app.py
 
 ## Notes
 - Raw Transfermarkt CSVs (`data/`) are excluded via `.gitignore` due to GitHub's 100 MB file limit.
-- Model snapshot: December 22, 2026. Actual transfer fees vary due to contract length, release clauses, and club negotiations.
+- Dataset coverage: match stats through `June 28, 2026` (training/test paid top-5 transfers through `February 2, 2026`). Actual transfer fees vary due to contract length, release clauses, and club negotiations.
