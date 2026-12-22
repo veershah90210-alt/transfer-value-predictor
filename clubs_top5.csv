@@ -1,0 +1,177 @@
+club_id,name,domestic_competition_id
+2036,1. Fußballclub Heidenheim 1846,L1
+3,1.FC Köln,L1
+4,1.FC Nuremberg,L1
+89,1.FC Union Berlin,L1
+39,1.FSV Mainz 05,L1
+1147,AC Ajaccio,FR1
+4102,AC Carpi,IT1
+5,AC Milan,IT1
+2919,AC Monza,IT1
+430,ACF Fiorentina,IT1
+989,AFC Bournemouth,GB1
+290,AJ Auxerre,FR1
+162,AS Monaco,FR1
+1159,AS Nancy-Lorraine,FR1
+618,AS Saint-Étienne,FR1
+1416,Amiens SC,FR1
+1420,Angers SCO,FR1
+10,Arminia Bielefeld,L1
+11,Arsenal FC,GB1
+12,Associazione Sportiva Roma,IT1
+405,Aston Villa,GB1
+800,Atalanta BC,IT1
+621,Athletic Bilbao,ES1
+13,Atlético de Madrid,ES1
+15,Bayer 04 Leverkusen,L1
+27,Bayern Munich,L1
+4171,Benevento Calcio,IT1
+1025,Bologna Football Club 1909,IT1
+16,Borussia Dortmund,L1
+18,Borussia Mönchengladbach,L1
+1148,Brentford FC,GB1
+19,Brescia Calcio,IT1
+1237,Brighton & Hove Albion,GB1
+1132,Burnley FC,GB1
+331,CA Osasuna,ES1
+1244,CD Leganés,ES1
+1390,Cagliari Calcio,IT1
+603,Cardiff City,GB1
+1627,Catania FC,IT1
+940,Celta de Vigo,ES1
+1429,Cesena FC,IT1
+631,Chelsea FC,GB1
+862,Chievo Verona,IT1
+3524,Clermont Foot 63,FR1
+1047,Como 1907,IT1
+873,Crystal Palace,GB1
+2687,Cádiz CF,ES1
+993,Córdoba CF,ES1
+2921,Delfino Pescara 1936,IT1
+1108,Deportivo Alavés,ES1
+897,Deportivo de La Coruña,ES1
+2969,Dijon FCO,FR1
+855,EA Guingamp,FR1
+1095,ESTAC Troyes,FR1
+23,Eintracht Braunschweig,L1
+24,Eintracht Frankfurt,L1
+1531,Elche CF,ES1
+29,Everton FC,GB1
+167,FC Augsburg,L1
+131,FC Barcelona,ES1
+4083,FC Crotone,IT1
+749,FC Empoli,IT1
+40,FC Girondins Bordeaux,FR1
+4795,FC Ingolstadt 04,L1
+1158,FC Lorient,FR1
+347,FC Metz,FR1
+995,FC Nantes,FR1
+33,FC Schalke 04,L1
+750,FC Sochaux-Montbéliard,FR1
+35,FC St. Pauli,L1
+415,FC Toulouse,FR1
+38,Fortuna Düsseldorf,L1
+8970,Frosinone Calcio,IT1
+931,Fulham FC,GB1
+3558,GFC Ajaccio,FR1
+252,Genoa CFC,IT1
+3709,Getafe CF,ES1
+12321,Girona FC,ES1
+16795,Granada CF,ES1
+41,Hamburger SV,L1
+42,Hannover 96,L1
+276,Hellas Verona,IT1
+44,Hertha BSC,L1
+269,Holstein Kiel,L1
+1110,Huddersfield Town,GB1
+3008,Hull City,GB1
+46,Inter Milan,IT1
+677,Ipswich Town,GB1
+506,Juventus FC,IT1
+1082,LOSC Lille,FR1
+738,Le Havre AC,FR1
+399,Leeds United,GB1
+1003,Leicester City,GB1
+3368,Levante UD,ES1
+31,Liverpool FC,GB1
+1031,Luton Town,GB1
+281,Manchester City,GB1
+985,Manchester United,GB1
+641,Middlesbrough FC,GB1
+969,Montpellier HSC,FR1
+1084,Málaga CF,ES1
+762,Newcastle United,GB1
+1123,Norwich City,GB1
+703,Nottingham Forest,GB1
+1160,Nîmes Olympique,FR1
+417,OGC Nice,FR1
+1041,Olympique Lyon,FR1
+244,Olympique Marseille,FR1
+458,Palermo FC,IT1
+10004,Paris FC,FR1
+583,Paris Saint-Germain,FR1
+130,Parma Calcio 1913,IT1
+4172,Pisa Sporting Club,IT1
+1039,Queens Park Rangers,GB1
+23826,RB Leipzig,L1
+826,RC Lens,FR1
+667,RC Strasbourg Alsace,FR1
+714,RCD Espanyol Barcelona,ES1
+237,RCD Mallorca,ES1
+367,Rayo Vallecano,ES1
+1032,Reading FC,GB1
+150,Real Betis Balompié,ES1
+418,Real Madrid,ES1
+2497,Real Oviedo,ES1
+681,Real Sociedad,ES1
+366,Real Valladolid CF,ES1
+142,Real Zaragoza,ES1
+595,SC Bastia,FR1
+60,SC Freiburg,L1
+127,SC Paderborn 07,L1
+1533,SD Eibar,ES1
+5358,SD Huesca,ES1
+1162,SM Caen,FR1
+2722,SPAL,IT1
+6195,SSC Napoli,IT1
+105,SV Darmstadt 98,L1
+86,SV Werder Bremen,L1
+368,Sevilla FC,ES1
+350,Sheffield United,GB1
+1387,Siena FC,IT1
+398,Società Sportiva Lazio S.p.A.,IT1
+180,Southampton FC,GB1
+65,SpVgg Greuther Fürth,L1
+3522,Spezia Calcio,IT1
+2448,Sporting Gijón,ES1
+3911,Stade Brestois 29,FR1
+1421,Stade Reims,FR1
+273,Stade Rennais FC,FR1
+512,Stoke City,GB1
+289,Sunderland AFC,GB1
+2288,Swansea City,GB1
+533,TSG 1899 Hoffenheim,L1
+14171,Thonon Évian Grand Genève FC,FR1
+416,Torino FC,IT1
+148,Tottenham Hotspur,GB1
+1038,UC Sampdoria,IT1
+3302,UD Almería,ES1
+472,UD Las Palmas,ES1
+2239,US Cremonese,IT1
+1005,US Lecce,IT1
+1210,US Livorno 1915,IT1
+380,US Salernitana 1919,IT1
+6574,US Sassuolo,IT1
+410,Udinese Calcio,IT1
+1049,Valencia CF,ES1
+1423,Valenciennes FC,FR1
+607,Venezia FC,IT1
+79,VfB Stuttgart,L1
+80,VfL Bochum,L1
+82,VfL Wolfsburg,L1
+1050,Villarreal CF,ES1
+1010,Watford FC,GB1
+984,West Bromwich Albion,GB1
+379,West Ham United,GB1
+1071,Wigan Athletic,GB1
+543,Wolverhampton Wanderers,GB1
